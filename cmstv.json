@@ -1,7 +1,7 @@
 {
  "name": "CineNest 公共接口",
  "format": "cmstv/1",
- "updated": "2026-12-17 22:56 UTC",
+ "updated": "2026-12-18 22:57 UTC",
  "count": 123,
  "note": "未验活，按人气（被多少个上游收录）排序；播放时自动跳过不通的源",
  "sites": [
@@ -10,47 +10,23 @@
    "api": "https://bfzyapi.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 7
+   "seen": "2026-12-18",
+   "hot": 6
   },
   {
    "name": "红牛资源·hongniuzy2",
    "api": "https://www.hongniuzy2.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 7
+   "seen": "2026-12-18",
+   "hot": 6
   },
   {
    "name": "量子资源",
    "api": "https://cj.lziapi.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 7
-  },
-  {
-   "name": "iKun资源",
-   "api": "https://ikunzyapi.com/api.php/provide/vod",
-   "adult": false,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 6
-  },
-  {
-   "name": "樱花资源",
-   "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-   "adult": false,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 6
-  },
-  {
-   "name": "电影天堂",
-   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
-   "adult": false,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 6
   },
   {
@@ -58,23 +34,7 @@
    "api": "https://cj.ffzyapi.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 6
-  },
-  {
-   "name": "飘零资源",
-   "api": "https://p2100.net/api.php/provide/vod",
-   "adult": false,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 6
-  },
-  {
-   "name": "魔都资源",
-   "api": "https://www.mdzyapi.com/api.php/provide/vod",
-   "adult": false,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 6
   },
   {
@@ -82,79 +42,47 @@
    "api": "https://360zy.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 5
   },
   {
-   "name": "光速资源",
-   "api": "https://api.guangsuapi.com/api.php/provide/vod",
+   "name": "iKun资源",
+   "api": "https://ikunzyapi.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 5
   },
   {
-   "name": "卧龙资源·wolongzyw",
-   "api": "https://wolongzyw.com/api.php/provide/vod",
+   "name": "樱花资源",
+   "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 5
   },
   {
-   "name": "旺旺短剧",
-   "api": "https://wwzy.tv/api.php/provide/vod",
+   "name": "电影天堂",
+   "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 5
   },
   {
-   "name": "极速资源",
-   "api": "https://jszyapi.com/api.php/provide/vod",
+   "name": "飘零资源",
+   "api": "https://p2100.net/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 5
   },
   {
-   "name": "茅台资源",
-   "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
+   "name": "魔都资源",
+   "api": "https://www.mdzyapi.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 5
-  },
-  {
-   "name": "虎牙资源",
-   "api": "https://www.huyaapi.com/api.php/provide/vod",
-   "adult": false,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 5
-  },
-  {
-   "name": "豪华资源",
-   "api": "https://hhzyapi.com/api.php/provide/vod",
-   "adult": false,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 5
-  },
-  {
-   "name": "速博资源",
-   "api": "https://subocaiji.com/api.php/provide/vod",
-   "adult": false,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 5
-  },
-  {
-   "name": "魔都动漫",
-   "api": "https://caiji.moduapi.cc/api.php/provide/vod",
-   "adult": false,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 5
   },
   {
@@ -162,15 +90,15 @@
    "api": "https://api.ukuapi.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 4
   },
   {
-   "name": "U酷资源88",
-   "api": "https://api.ukuapi88.com/api.php/provide/vod",
+   "name": "光速资源",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 4
   },
   {
@@ -178,39 +106,63 @@
    "api": "https://collect.wolongzyw.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 4
   },
   {
-   "name": "如意资源",
-   "api": "https://cj.rycjapi.com/api.php/provide/vod",
+   "name": "卧龙资源·wolongzyw",
+   "api": "https://wolongzyw.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 4
   },
   {
-   "name": "爱奇艺",
-   "api": "https://iqiyizyapi.com/api.php/provide/vod",
+   "name": "旺旺短剧",
+   "api": "https://wwzy.tv/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 4
   },
   {
-   "name": "猫眼资源",
-   "api": "https://api.maoyanapi.top/api.php/provide/vod",
+   "name": "极速资源",
+   "api": "https://jszyapi.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 4
   },
   {
-   "name": "金鹰点播",
-   "api": "https://jinyingzy.com/api.php/provide/vod",
+   "name": "茅台资源",
+   "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
+   "hot": 4
+  },
+  {
+   "name": "虎牙资源",
+   "api": "https://www.huyaapi.com/api.php/provide/vod",
+   "adult": false,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 4
+  },
+  {
+   "name": "豪华资源",
+   "api": "https://hhzyapi.com/api.php/provide/vod",
+   "adult": false,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 4
+  },
+  {
+   "name": "速博资源",
+   "api": "https://subocaiji.com/api.php/provide/vod",
+   "adult": false,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
    "hot": 4
   },
   {
@@ -218,15 +170,7 @@
    "api": "https://jyzyapi.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 4
-  },
-  {
-   "name": "非凡资源·api",
-   "api": "https://api.ffzyapi.com/api.php/provide/vod",
-   "adult": false,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 4
   },
   {
@@ -234,15 +178,47 @@
    "api": "https://mozhuazy.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 4
   },
   {
-   "name": "旺旺资源",
-   "api": "https://api.wwzy.tv/api.php/provide/vod",
+   "name": "魔都动漫",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
+   "hot": 4
+  },
+  {
+   "name": "U酷资源88",
+   "api": "https://api.ukuapi88.com/api.php/provide/vod",
+   "adult": false,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 3
+  },
+  {
+   "name": "如意资源",
+   "api": "https://cj.rycjapi.com/api.php/provide/vod",
+   "adult": false,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 3
+  },
+  {
+   "name": "爱奇艺",
+   "api": "https://iqiyizyapi.com/api.php/provide/vod",
+   "adult": false,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 3
+  },
+  {
+   "name": "猫眼资源",
+   "api": "https://api.maoyanapi.top/api.php/provide/vod",
+   "adult": false,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
    "hot": 3
   },
   {
@@ -250,7 +226,7 @@
    "api": "https://www.hongniuzy3.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 3
   },
   {
@@ -258,7 +234,7 @@
    "api": "https://caiji.dbzy.tv/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 3
   },
   {
@@ -266,31 +242,31 @@
    "api": "https://dbzy.tv/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 3
   },
   {
-   "name": "caiji.dbzy5.com",
-   "api": "https://caiji.dbzy5.com/api.php/provide/vod",
+   "name": "金鹰点播",
+   "api": "https://jinyingzy.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 2
+   "seen": "2026-12-18",
+   "hot": 3
   },
   {
-   "name": "zy.jinchancaiji.com",
-   "api": "https://zy.jinchancaiji.com/api.php/provide/vod",
+   "name": "非凡资源·api",
+   "api": "https://api.ffzyapi.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 2
+   "seen": "2026-12-18",
+   "hot": 3
   },
   {
    "name": "七七影视",
    "api": "https://www.qiqidys.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 2
   },
   {
@@ -298,7 +274,7 @@
    "api": "https://huawei8.live/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 2
   },
   {
@@ -306,7 +282,7 @@
    "api": "https://collect.wolongzy.cc/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 2
   },
   {
@@ -314,7 +290,7 @@
    "api": "https://tyyszyapi.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 2
   },
   {
@@ -322,7 +298,7 @@
    "api": "https://tyyszy.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 2
   },
   {
@@ -330,7 +306,7 @@
    "api": "https://zy.xmm.hk/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 2
   },
   {
@@ -338,7 +314,15 @@
    "api": "https://gayapi.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
+   "hot": 2
+  },
+  {
+   "name": "旺旺资源",
+   "api": "https://api.wwzy.tv/api.php/provide/vod",
+   "adult": false,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
    "hot": 2
   },
   {
@@ -346,7 +330,7 @@
    "api": "https://api.fczy888.me/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 2
   },
   {
@@ -354,7 +338,7 @@
    "api": "https://api.jmzy.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 2
   },
   {
@@ -362,7 +346,7 @@
    "api": "https://json.heimuer.xyz/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 2
   },
   {
@@ -370,7 +354,7 @@
    "api": "https://json02.heimuer.xyz/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 2
   },
   {
@@ -386,7 +370,7 @@
    "api": "https://a.uezy.pw/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -394,7 +378,15 @@
    "api": "http://api.1080zyku.com/inc/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
+   "hot": 1
+  },
+  {
+   "name": "caiji.dbzy5.com",
+   "api": "https://caiji.dbzy5.com/api.php/provide/vod",
+   "adult": false,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -410,7 +402,7 @@
    "api": "https://fqzy4.me/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -418,7 +410,7 @@
    "api": "https://subocj.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -426,7 +418,7 @@
    "api": "https://to.to-long.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -434,7 +426,7 @@
    "api": "https://vs.okcdn100.top/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -442,7 +434,7 @@
    "api": "https://www.fantuan.tv/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -450,7 +442,7 @@
    "api": "https://www.heimuer.tv/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -459,6 +451,14 @@
    "adult": false,
    "first": "2026-11-05",
    "seen": "2026-12-17",
+   "hot": 1
+  },
+  {
+   "name": "zy.jinchancaiji.com",
+   "api": "https://zy.jinchancaiji.com/api.php/provide/vod",
+   "adult": false,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -474,7 +474,7 @@
    "api": "https://www.39kan.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -482,7 +482,7 @@
    "api": "https://49zyw.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -490,7 +490,7 @@
    "api": "https://caiji.qhzyapi.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -498,7 +498,7 @@
    "api": "https://www.kuaiyunzy.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -506,7 +506,7 @@
    "api": "https://caiji.kczyapi.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -514,7 +514,7 @@
    "api": "http://47.113.126.237:1234/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -522,7 +522,7 @@
    "api": "https://haiwaikan.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -530,7 +530,7 @@
    "api": "https://xzcjz.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -538,7 +538,7 @@
    "api": "https://zzdj.cc/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -546,7 +546,7 @@
    "api": "http://www.ahjiuman.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -554,7 +554,7 @@
    "api": "https://www.feisuzyapi.com/api.php/provide/vod",
    "adult": false,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -562,55 +562,15 @@
    "api": "https://api.apibdzy.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 7
-  },
-  {
-   "name": "最大点播",
-   "api": "https://zuidazy.me/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 6
   },
   {
-   "name": "丫丫资源",
-   "api": "https://cj.yayazy.net/api.php/provide/vod",
+   "name": "最大点播",
+   "api": "http://zuidazy.me/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 5
-  },
-  {
-   "name": "无尽资源·api",
-   "api": "https://api.wujinapi.com/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 5
-  },
-  {
-   "name": "无尽资源·api",
-   "api": "https://api.wujinapi.me/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 5
-  },
-  {
-   "name": "最大资源",
-   "api": "https://api.zuidapi.com/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 5
-  },
-  {
-   "name": "索尼资源",
-   "api": "https://suoniapi.com/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 5
   },
   {
@@ -618,135 +578,111 @@
    "api": "https://sdzyapi.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 5
+  },
+  {
+   "name": "丫丫资源",
+   "api": "https://cj.yayazy.net/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 4
+  },
+  {
+   "name": "无尽资源·api",
+   "api": "https://api.wujinapi.me/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 4
+  },
+  {
+   "name": "无尽资源·api",
+   "api": "https://api.wujinapi.com/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 4
+  },
+  {
+   "name": "最大资源",
+   "api": "https://api.zuidapi.com/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 4
+  },
+  {
+   "name": "索尼资源",
+   "api": "https://suoniapi.com/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 4
   },
   {
    "name": "AV-155资源",
    "api": "https://155api.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 4
+   "seen": "2026-12-18",
+   "hot": 3
   },
   {
    "name": "AV-91麻豆",
    "api": "https://91md.me/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 4
+   "seen": "2026-12-18",
+   "hot": 3
   },
   {
    "name": "AV-AIvin",
    "api": "http://lbapiby.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 4
+   "seen": "2026-12-18",
+   "hot": 3
   },
   {
    "name": "AV-JKUN资源",
    "api": "https://jkunzyapi.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 4
-  },
-  {
-   "name": "AV-乐播资源",
-   "api": "https://lbapi9.com/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 4
-  },
-  {
-   "name": "AV-奥斯卡资源",
-   "api": "https://aosikazy.com/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 4
-  },
-  {
-   "name": "AV-奶香香",
-   "api": "https://Naixxzy.com/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 4
-  },
-  {
-   "name": "AV-玉兔资源",
-   "api": "https://apiyutu.com/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 4
-  },
-  {
-   "name": "AV-番号资源",
-   "api": "http://fhapi9.com/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 4
-  },
-  {
-   "name": "AV-精品资源",
-   "api": "https://www.jingpinx.com/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 4
-  },
-  {
-   "name": "AV-老色逼资源",
-   "api": "https://apilsbzy1.com/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 4
-  },
-  {
-   "name": "AV-辣椒资源",
-   "api": "https://apilj.com/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 4
-  },
-  {
-   "name": "AV-鲨鱼资源",
-   "api": "https://shayuapi.com/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 4
-  },
-  {
-   "name": "CK资源",
-   "api": "https://ckzy.me/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 4
-  },
-  {
-   "name": "细胞采集黄色",
-   "api": "https://www.xxibaozyw.com/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 4
+   "seen": "2026-12-18",
+   "hot": 3
   },
   {
    "name": "AV-souav资源",
    "api": "https://api.souavzy.vip/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
+   "hot": 3
+  },
+  {
+   "name": "AV-乐播资源",
+   "api": "https://lbapi9.com/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 3
+  },
+  {
+   "name": "AV-奥斯卡资源",
+   "api": "https://aosikazy.com/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 3
+  },
+  {
+   "name": "AV-奶香香",
+   "api": "https://Naixxzy.com/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
    "hot": 3
   },
   {
@@ -754,15 +690,39 @@
    "api": "https://slapibf.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 3
   },
   {
-   "name": "AV-百万资源",
-   "api": "https://api.bwzyz.com/api.php/provide/vod",
+   "name": "AV-玉兔资源",
+   "api": "https://apiyutu.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
+   "hot": 3
+  },
+  {
+   "name": "AV-番号资源",
+   "api": "http://fhapi9.com/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 3
+  },
+  {
+   "name": "AV-精品资源",
+   "api": "https://www.jingpinx.com/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 3
+  },
+  {
+   "name": "AV-老色逼资源",
+   "api": "https://apilsbzy1.com/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
    "hot": 3
   },
   {
@@ -770,7 +730,31 @@
    "api": "https://api.sexnguon.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
+   "hot": 3
+  },
+  {
+   "name": "AV-辣椒资源",
+   "api": "https://apilj.com/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 3
+  },
+  {
+   "name": "AV-鲨鱼资源",
+   "api": "https://shayuapi.com/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 3
+  },
+  {
+   "name": "CK资源",
+   "api": "https://ckzy.me/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
    "hot": 3
   },
   {
@@ -778,15 +762,15 @@
    "api": "https://api.niuniuzy.me/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 3
   },
   {
-   "name": "索尼-闪电资源",
-   "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
+   "name": "细胞采集黄色",
+   "api": "https://www.xxibaozyw.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 3
   },
   {
@@ -794,23 +778,15 @@
    "api": "https://hsckzy888.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 3
   },
   {
-   "name": "api.ddapi.cc",
-   "api": "https://api.ddapi.cc/api.php/provide/vod",
+   "name": "AV-百万资源",
+   "api": "https://api.bwzyz.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 2
-  },
-  {
-   "name": "apidanaizi.com",
-   "api": "https://apidanaizi.com/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 2
   },
   {
@@ -818,15 +794,7 @@
    "api": "https://api.wujinapi.cc/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
-   "hot": 2
-  },
-  {
-   "name": "xingba222.com",
-   "api": "https://xingba222.com/api.php/provide/vod",
-   "adult": true,
-   "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 2
   },
   {
@@ -834,7 +802,7 @@
    "api": "https://dadiapi.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 2
   },
   {
@@ -842,7 +810,7 @@
    "api": "https://xingba111.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 2
   },
   {
@@ -850,7 +818,15 @@
    "api": "https://api.wujinapi.net/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
+   "hot": 2
+  },
+  {
+   "name": "索尼-闪电资源",
+   "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
    "hot": 2
   },
   {
@@ -858,7 +834,7 @@
    "api": "https://91av.cyou/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -867,6 +843,14 @@
    "adult": true,
    "first": "2026-11-05",
    "seen": "2026-12-17",
+   "hot": 1
+  },
+  {
+   "name": "api.ddapi.cc",
+   "api": "https://api.ddapi.cc/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -886,6 +870,14 @@
    "hot": 1
   },
   {
+   "name": "apidanaizi.com",
+   "api": "https://apidanaizi.com/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 1
+  },
+  {
    "name": "beiyong.slapibf.com",
    "api": "https://beiyong.slapibf.com/api.php/provide/vod",
    "adult": true,
@@ -898,7 +890,7 @@
    "api": "https://bhziyuan.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -946,7 +938,7 @@
    "api": "https://vnzyz.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -954,7 +946,7 @@
    "api": "https://www.avre06.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
@@ -974,11 +966,19 @@
    "hot": 1
   },
   {
+   "name": "xingba222.com",
+   "api": "https://xingba222.com/api.php/provide/vod",
+   "adult": true,
+   "first": "2026-11-05",
+   "seen": "2026-12-18",
+   "hot": 1
+  },
+  {
    "name": "xxavs.com",
    "api": "https://xxavs.com/api.php/provide/vod",
    "adult": true,
    "first": "2026-11-05",
-   "seen": "2026-12-17",
+   "seen": "2026-12-18",
    "hot": 1
   },
   {
